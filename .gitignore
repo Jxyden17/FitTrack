@@ -1,0 +1,8 @@
+.env
+.env.local
+.idea
+.vscode
+.claude
+AGENTS.md
+docs
+.m2

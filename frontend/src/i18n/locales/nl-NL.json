@@ -1,0 +1,83 @@
+{
+  "brand": {
+    "name": "DBB Bank",
+    "tagline": "Beste Bank van NL"
+  },
+  "nav": {
+    "home": "Home",
+    "accounts": "Rekeningen",
+    "transfers": "Overboekingen",
+    "signIn": "Inloggen",
+    "register": "Registreren",
+    "logout": "Uitloggen",
+    "welcome": "Hoi, {name}"
+  },
+  "common": {
+    "loading": "Laden...",
+    "creating": "Aanmaken...",
+    "reset": "Herstellen",
+    "continue": "Doorgaan",
+    "waiting": "Wachten",
+    "language": "Taal"
+  },
+  "footer": {
+    "copyright": "\u00a9 {year} {brand} \u00b7 {tagline}"
+  },
+  "home": {
+    "label": "Welkom",
+    "title": "Welkom terug, {name}",
+    "description": "Je geauthenticeerde sessie is actief. Bankfuncties verschijnen hier zodra de backend verder wordt uitgebreid.",
+    "descriptionPending": "Je account is aangemaakt en je bent ingelogd, maar klanttoegang blijft beperkt totdat een medewerker je profiel goedkeurt.",
+    "summaryLabel": "Huidig profiel",
+    "summaryDescription": "Dit scherm gebruikt nu de ingelogde gebruiker van `/api/users/me` in plaats van de oude demo met voorbeeldgebruikers.",
+    "summaryDescriptionPending": "Je klantrecord wacht op handmatige goedkeuring. Tot die tijd is dit homescherm de enige route die beschikbaar blijft.",
+    "roleLabel": "Rol",
+    "statusLabel": "Goedkeuring",
+    "statusApproved": "Goedgekeurd",
+    "statusPending": "Wacht op goedkeuring",
+    "nextLabel": "Volgende stap",
+    "nextTitle": "Klaar voor beveiligde routes",
+    "nextDescription": "Rekeningen en overboekingen zitten nu achter authenticatie, en de app herstelt je sessie via `/api/auth/refresh` na een refresh.",
+    "nextTitlePending": "Wachten op goedkeuring door medewerker",
+    "nextDescriptionPending": "Rekeningen en overboekingen worden beschikbaar nadat je klantprofiel is goedgekeurd. Tot die tijd blijf je op dit overzicht terwijl de controle loopt."
+  },
+  "accounts": {
+    "label": "Rekeningen",
+    "title": "Rekeningoverzicht",
+    "description": "Dit is een placeholderpagina voor rekeningsaldi, rekeningtypes en transactiegeschiedenis. De navigatielink is al geconfigureerd via Vue Router en klaar voor echte API-data."
+  },
+  "transfers": {
+    "label": "Overboekingen",
+    "title": "Geld overmaken",
+    "description": "Deze route is klaar voor een overboekingsformulier met selectie van bronrekening, IBAN-velden, bedragvalidatie en een aanroep naar het backend-overboekingsendpoint."
+  },
+  "login": {
+    "label": "Authenticatie",
+    "title": "Inloggen",
+    "description": "Gebruik je Project Bank-gegevens om verder te gaan naar de beveiligde app.",
+    "emailLabel": "E-mail",
+    "passwordLabel": "Wachtwoord",
+    "continueButton": "Doorgaan",
+    "registrationSuccess": "Account aangemaakt. Log in om verder te gaan.",
+    "registerPrompt": "Nog geen account?",
+    "registerLink": "Nu registreren"
+  },
+  "register": {
+    "label": "Aanmelden",
+    "title": "Maak je klantaccount aan",
+    "description": "Registratie maakt eerst een niet-goedgekeurd klantprofiel aan. Een medewerker moet je daarna nog goedkeuren voordat rekeningroutes beschikbaar worden.",
+    "firstNameLabel": "Voornaam",
+    "lastNameLabel": "Achternaam",
+    "emailLabel": "E-mail",
+    "passwordLabel": "Wachtwoord",
+    "phoneNumberLabel": "Telefoonnummer",
+    "bsnNumberLabel": "BSN-nummer",
+    "continueButton": "Account aanmaken",
+    "loginPrompt": "Al geregistreerd?",
+    "loginLink": "Inloggen"
+  },
+  "languages": {
+    "en-GB": "English (UK)",
+    "nl-NL": "Nederlands"
+  }
+}
