@@ -10,7 +10,7 @@ This module contains the Spring Boot backend for ProjectBankApp.
 - Spring Data JPA
 - Spring Security
 - Jakarta Bean Validation
-- MariaDB driver
+- PostgreSQL driver
 - H2 for tests
 - JUnit with Spring Boot test support
 
@@ -92,7 +92,7 @@ The backend reads these environment variables:
 Default local fallback values exist in the properties file, but in practice the project is meant to be run through Docker Compose or with explicit environment configuration.
 
 For local and CI tests:
-- `src/test/resources/application.properties` switches the datasource to H2
+- `src/test/resources/application.properties` switches the datasource to H2 in PostgreSQL compatibility mode
 - `src/main/resources/schema.sql` creates the `users` and `refresh_tokens` tables
 - `src/main/resources/data.sql` is intentionally minimal
 - functional tests create their own users instead of relying on shared application seed data

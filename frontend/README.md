@@ -105,7 +105,7 @@ docker compose up backend
 Local database mode:
 
 ```bash
-docker compose --env-file .env.local -f docker-compose.yml -f docker-compose.local.yml up backend db phpmyadmin
+docker compose --env-file .env.local -f docker-compose.yml -f docker-compose.local.yml up backend db adminer
 ```
 
 Then in the `frontend` folder:

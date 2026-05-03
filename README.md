@@ -1,9 +1,9 @@
 # ProjectBankApp
 
-ProjectBankApp is a student banking demo with:
+ProjectBankApp is currently being converted into a fitness tracker with:
 - a Spring Boot backend in `backend/api`
 - a Vue 3 frontend in `frontend`
-- Docker Compose setups for a remote database flow and a local MariaDB flow
+- Docker Compose setups for a remote database flow and a local PostgreSQL flow
 
 The current implementation focuses on authentication and gated customer onboarding:
 - customer registration
@@ -16,7 +16,7 @@ The current implementation focuses on authentication and gated customer onboardi
 - `backend/api` contains the Java API
 - `frontend` contains the Vue/Tailwind UI
 - `docker-compose.yml` starts the default remote database setup
-- `docker-compose.local.yml` adds local MariaDB and phpMyAdmin
+- `docker-compose.local.yml` adds local PostgreSQL and Adminer
 - `.env` is the default remote environment
 - `.env.local` is the local Docker environment
 
@@ -28,7 +28,7 @@ This mode starts:
 - `backend`
 - `frontend`
 
-The backend uses the online MariaDB connection from `.env`.
+The backend uses the online PostgreSQL connection from `.env`.
 
 Start it with:
 
@@ -50,7 +50,7 @@ This mode starts:
 - `backend`
 - `frontend`
 - `db`
-- `phpmyadmin`
+- `adminer`
 
 Start it with:
 
@@ -58,7 +58,7 @@ Start it with:
 docker compose --env-file .env.local -f docker-compose.yml -f docker-compose.local.yml up --build
 ```
 
-`phpmyadmin` is only available in local mode and uses the values from `.env.local`.
+`adminer` is only available in local mode and uses the values from `.env.local`.
 
 ## How the app is structured
 
@@ -144,7 +144,7 @@ docker compose up backend
 Local database mode:
 
 ```bash
-docker compose --env-file .env.local -f docker-compose.yml -f docker-compose.local.yml up backend db phpmyadmin
+docker compose --env-file .env.local -f docker-compose.yml -f docker-compose.local.yml up backend db adminer
 ```
 
 Then start the frontend locally:

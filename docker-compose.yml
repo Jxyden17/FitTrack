@@ -2,7 +2,7 @@ services:
   backend:
     build:
       context: ./backend/api
-    container_name: projectbankapp-backend
+    container_name: fitnesstracker-backend
     restart: unless-stopped
     environment:
       SPRING_DATASOURCE_URL: ${SPRING_DATASOURCE_URL}
@@ -16,7 +16,7 @@ services:
   frontend:
     build:
       context: ./frontend
-    container_name: projectbankapp-frontend
+    container_name: fitnesstracker-frontend
     restart: unless-stopped
     depends_on:
       - backend
