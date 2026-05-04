@@ -1,6 +1,6 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { LOCALE_STORAGE_KEY, SUPPORTED_LOCALES } from '../i18n'
+import { LOCALE_STORAGE_KEY, SUPPORTED_LOCALES } from '../../i18n'
 
 export const useLocale = () => {
   const { locale, t } = useI18n()

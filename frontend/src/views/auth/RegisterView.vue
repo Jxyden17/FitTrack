@@ -35,11 +35,11 @@
 <script setup>
 import { reactive, ref } from 'vue'
 import { RouterLink, useRouter } from 'vue-router'
-import PageHeader from '../components/ui/PageHeader.vue'
-import TextInput from '../components/ui/TextInput.vue'
-import Button from '../components/ui/Button.vue'
-import FeedbackBanner from '../components/ui/FeedbackBanner.vue'
-import { useAuth } from '../composables/useAuth'
+import PageHeader from '../../shared/components/ui/PageHeader.vue'
+import TextInput from '../../shared/components/ui/TextInput.vue'
+import Button from '../../shared/components/ui/Button.vue'
+import FeedbackBanner from '../../shared/components/ui/FeedbackBanner.vue'
+import { useAuth } from '../../shared/composables/useAuth'
 
 const auth = useAuth()
 const router = useRouter()

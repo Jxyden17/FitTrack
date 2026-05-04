@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Weight Tracker",
+    "name": "FitTrack",
     "tagline": "Voortgang per week"
   },
   "nav": {
@@ -52,6 +52,7 @@
     "quickAddLabel": "Check-in",
     "quickAddTitle": "Nieuwe meting toevoegen",
     "quickAddButton": "Meting opslaan",
+    "autoTimeHint": "Datum en tijd worden automatisch op nu gezet.",
     "addSuccess": "Gewicht opgeslagen.",
     "recentLabel": "Recent",
     "recentTitle": "Laatste metingen",
@@ -69,6 +70,9 @@
     "entryCount": "{count} metingen opgeslagen",
     "sortNewest": "Nieuwste",
     "sortOldest": "Oudste",
+    "changeDateButton": "Datum aanpassen",
+    "hideDateButton": "Datum verbergen",
+    "autoDateHint": "Standaard gebruiken we de datum en tijd van nu.",
     "weightLabel": "Gewicht",
     "measuredAtLabel": "Datum en tijd",
     "noteLabel": "Notitie",
@@ -99,6 +103,27 @@
     "gainGuideLabel": "Spieropbouw: +0,25% per week",
     "actualWeightLabel": "Echte meting",
     "noMeasurement": "Geen meting die dag",
+    "measurementCheckLabel": "Meetmoment",
+    "measurementCheckTitle": "Hoe vergelijkbaar zijn je metingen?",
+    "measurementConsistentStatus": "Goed vergelijkbaar",
+    "measurementConsistentBody": "Je meeste metingen zijn in de {period} gedaan. Daardoor is je trend beter te lezen en tellen normale dag-schommelingen minder zwaar mee.",
+    "measurementShiftedStatus": "Ander moment vandaag",
+    "measurementShiftedBody": "Je weegt meestal in de {usualPeriod}, maar je laatste meting was in de {latestPeriod}. Vergelijk die meting vooral met dagen waarop je rond hetzelfde moment woog.",
+    "measurementMixedStatus": "Wisselende momenten",
+    "measurementMixedBody": "Je metingen zitten verspreid over de dag. Dat kan je lijn rommeliger maken, omdat gewicht later op de dag vaak hoger is door eten, drinken, zout en training.",
+    "measurementEmptyStatus": "Nog geen check",
+    "measurementEmptyBody": "Log een paar metingen om te zien of je weegmoment consistent genoeg is voor sterke inzichten.",
+    "measurementUsualTime": "Meestal",
+    "measurementLatestTime": "Laatste",
+    "measurementDataLabel": "Gebaseerd op",
+    "measurementCount": "{count} metingen",
+    "measurementMixedPeriod": "Verspreid",
+    "measurementPeriods": {
+      "morning": "ochtend",
+      "afternoon": "middag",
+      "evening": "avond",
+      "night": "nacht"
+    },
     "paceLabel": "Tempo-check",
     "paceTitle": "Past je weektempo bij je doel?",
     "paceLossMode": "Afvallen",

@@ -36,11 +36,11 @@
 import { reactive, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import PageHeader from '../components/ui/PageHeader.vue'
-import TextInput from '../components/ui/TextInput.vue'
-import Button from '../components/ui/Button.vue'
-import FeedbackBanner from '../components/ui/FeedbackBanner.vue'
-import { useAuth } from '../composables/useAuth'
+import PageHeader from '../../shared/components/ui/PageHeader.vue'
+import TextInput from '../../shared/components/ui/TextInput.vue'
+import Button from '../../shared/components/ui/Button.vue'
+import FeedbackBanner from '../../shared/components/ui/FeedbackBanner.vue'
+import { useAuth } from '../../shared/composables/useAuth'
 
 const form = reactive({
   username: '',

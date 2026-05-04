@@ -1,14 +1,18 @@
 <template>
   <header class="sticky top-0 z-50 border-b border-white/70 bg-white/80 shadow-[0_18px_50px_-38px_rgba(15,23,42,0.55)] backdrop-blur-xl">
     <nav class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-      <RouterLink to="/" class="flex min-w-0 items-center gap-3">
-        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-[1.1rem] bg-emerald-600 text-sm font-semibold tracking-[0.12em] text-white shadow-[0_14px_35px_-20px_rgba(5,150,105,0.85)]">
-          WT
-        </span>
-        <div class="min-w-0">
-          <p class="truncate text-xs font-semibold uppercase tracking-[0.22em] text-emerald-700">{{ $t('brand.name') }}</p>
-          <p class="hidden max-w-[12rem] truncate text-sm font-medium text-slate-600 sm:block">{{ $t('brand.tagline') }}</p>
-        </div>
+      <RouterLink
+        to="/"
+        class="flex min-w-0 items-center rounded-2xl outline-none transition focus-visible:ring-4 focus-visible:ring-emerald-100"
+        :aria-label="$t('brand.name')"
+      >
+        <img
+          src="/navBarLogo.png"
+          :alt="$t('brand.name')"
+          class="h-11 w-auto max-w-[9.5rem] object-contain sm:h-12 sm:max-w-[11.5rem]"
+          width="2176"
+          height="768"
+        >
       </RouterLink>
 
       <div

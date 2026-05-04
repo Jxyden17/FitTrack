@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Weight Tracker",
+    "name": "FitTrack",
     "tagline": "Progress, week by week"
   },
   "nav": {
@@ -52,6 +52,7 @@
     "quickAddLabel": "Check-in",
     "quickAddTitle": "Add a new check-in",
     "quickAddButton": "Save check-in",
+    "autoTimeHint": "Date and time are automatically set to now.",
     "addSuccess": "Weight entry added.",
     "recentLabel": "Recent",
     "recentTitle": "Latest check-ins",
@@ -69,6 +70,9 @@
     "entryCount": "{count} entries saved",
     "sortNewest": "Newest",
     "sortOldest": "Oldest",
+    "changeDateButton": "Change date",
+    "hideDateButton": "Hide date",
+    "autoDateHint": "By default we use the current date and time.",
     "weightLabel": "Weight",
     "measuredAtLabel": "Date and time",
     "noteLabel": "Note",
@@ -99,6 +103,27 @@
     "gainGuideLabel": "Muscle gain: +0.25% per week",
     "actualWeightLabel": "Actual check-in",
     "noMeasurement": "No check-in that day",
+    "measurementCheckLabel": "Weigh-in timing",
+    "measurementCheckTitle": "How comparable are your check-ins?",
+    "measurementConsistentStatus": "Good comparison",
+    "measurementConsistentBody": "Most of your check-ins happen in the {period}. That makes your trend easier to read and reduces the noise from normal day-to-day fluctuations.",
+    "measurementShiftedStatus": "Different timing today",
+    "measurementShiftedBody": "You usually weigh in during the {usualPeriod}, but your latest check-in was during the {latestPeriod}. Compare it mostly with days where you weighed in around the same time.",
+    "measurementMixedStatus": "Mixed timing",
+    "measurementMixedBody": "Your check-ins are spread across the day. That can make your line look noisier, because weight is often higher later in the day due to food, fluids, salt and training.",
+    "measurementEmptyStatus": "No check yet",
+    "measurementEmptyBody": "Log a few check-ins to see whether your weigh-in timing is consistent enough for stronger insights.",
+    "measurementUsualTime": "Usually",
+    "measurementLatestTime": "Latest",
+    "measurementDataLabel": "Based on",
+    "measurementCount": "{count} check-ins",
+    "measurementMixedPeriod": "Spread out",
+    "measurementPeriods": {
+      "morning": "morning",
+      "afternoon": "afternoon",
+      "evening": "evening",
+      "night": "night"
+    },
     "paceLabel": "Pace check",
     "paceTitle": "Does your weekly pace fit your goal?",
     "paceLossMode": "Fat loss",

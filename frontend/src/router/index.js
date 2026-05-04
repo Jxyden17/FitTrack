@@ -1,10 +1,10 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
-import WeightLogView from '../views/WeightLogView.vue'
-import InsightsView from '../views/InsightsView.vue'
-import LoginView from '../views/LoginView.vue'
-import RegisterView from '../views/RegisterView.vue'
-import { useAuth } from '../composables/useAuth'
+import HomeView from '../views/home/HomeView.vue'
+import WeightLogView from '../views/weight/WeightLogView.vue'
+import InsightsView from '../views/insights/InsightsView.vue'
+import LoginView from '../views/auth/LoginView.vue'
+import RegisterView from '../views/auth/RegisterView.vue'
+import { useAuth } from '../shared/composables/useAuth'
 
 const routes = [
   { path: '/', name: 'home', component: HomeView },

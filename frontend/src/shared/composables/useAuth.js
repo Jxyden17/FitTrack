@@ -1,6 +1,6 @@
 import { computed, reactive, readonly } from 'vue'
-import * as authService from '../services/authService'
-import { USER_ROLE } from '../constants/userRole'
+import * as authService from '../../services/authService'
+import { USER_ROLE } from '../../constants/userRole'
 
 const state = reactive({
   accessToken: '',
