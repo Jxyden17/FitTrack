@@ -1,5 +1,5 @@
 <template>
-  <section class="mx-auto max-w-xl rounded-[2rem] border border-slate-200 bg-white/90 p-8 shadow-[0_20px_60px_-40px_rgba(15,23,42,0.28)]">
+  <section class="mx-auto max-w-xl rounded-[2rem] border border-white/80 bg-white/90 p-6 shadow-[0_24px_70px_-42px_rgba(15,23,42,0.36)] backdrop-blur sm:p-8">
     <PageHeader
       :label="$t('register.label')"
       :title="$t('register.title')"
@@ -9,11 +9,7 @@
     <FeedbackBanner class="mt-6" :message="errorMessage" tone="error" />
 
     <form class="mt-8 space-y-4" @submit.prevent="submitRegistration">
-      <div class="grid gap-4 sm:grid-cols-2">
-        <TextInput v-model="form.firstName" :label="$t('register.firstNameLabel')" required />
-        <TextInput v-model="form.lastName" :label="$t('register.lastNameLabel')" required />
-      </div>
-      <TextInput v-model="form.email" :label="$t('register.emailLabel')" type="email" required />
+      <TextInput v-model="form.username" :label="$t('register.usernameLabel')" required />
       <TextInput
         v-model="form.password"
         :label="$t('register.passwordLabel')"
@@ -21,17 +17,15 @@
         :trim="false"
         required
       />
-      <TextInput v-model="form.phoneNumber" :label="$t('register.phoneNumberLabel')" required />
-      <TextInput v-model="form.bsnNumber" :label="$t('register.bsnNumberLabel')" required />
 
       <Button type="submit" class="w-full" :disabled="isSubmitting">
         {{ isSubmitting ? $t('common.creating') : $t('register.continueButton') }}
       </Button>
     </form>
 
-    <p class="mt-6 text-sm text-slate-600">
+    <p class="mt-6 text-sm leading-6 text-slate-600">
       {{ $t('register.loginPrompt') }}
-      <RouterLink class="font-semibold text-emerald-700 hover:text-emerald-600" to="/login">
+      <RouterLink class="font-semibold text-emerald-700 outline-none transition hover:text-emerald-600 focus-visible:rounded-md focus-visible:ring-4 focus-visible:ring-emerald-100" to="/login">
         {{ $t('register.loginLink') }}
       </RouterLink>
     </p>
@@ -51,12 +45,8 @@ const auth = useAuth()
 const router = useRouter()
 
 const form = reactive({
-  firstName: '',
-  lastName: '',
-  email: '',
+  username: '',
   password: '',
-  phoneNumber: '',
-  bsnNumber: '',
 })
 
 const isSubmitting = ref(false)
@@ -68,19 +58,15 @@ const submitRegistration = async () => {
 
   try {
     await auth.register({
-      firstName: form.firstName,
-      lastName: form.lastName,
-      email: form.email,
+      username: form.username,
       password: form.password,
-      phoneNumber: form.phoneNumber,
-      bsnNumber: form.bsnNumber,
     })
 
     await router.push({
       name: 'login',
       query: {
         registered: '1',
-        email: form.email,
+        username: form.username,
       },
     })
   } catch (error) {

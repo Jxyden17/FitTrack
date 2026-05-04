@@ -74,17 +74,10 @@ const auth = {
   state: readonly(state),
   accessToken: computed(() => state.accessToken),
   currentUser: computed(() => state.currentUser),
-  currentUserName: computed(() =>
-    [state.currentUser?.firstName, state.currentUser?.lastName].filter(Boolean).join(' '),
-  ),
+  currentUserName: computed(() => state.currentUser?.username ?? ''),
   isAuthenticated: computed(() => Boolean(state.accessToken && state.currentUser)),
-  isEmployee: computed(() => state.currentUser?.role === USER_ROLE.EMPLOYEE),
-  isApprovedCustomer: computed(
-    () => state.currentUser?.role === USER_ROLE.CUSTOMER && state.currentUser?.approved === true,
-  ),
-  isRestrictedCustomer: computed(
-    () => state.currentUser?.role === USER_ROLE.CUSTOMER && state.currentUser?.approved === false,
-  ),
+  isAdmin: computed(() => state.currentUser?.role === USER_ROLE.ADMIN),
+  isUser: computed(() => state.currentUser?.role === USER_ROLE.USER),
   bootstrapAuth,
   login,
   register,

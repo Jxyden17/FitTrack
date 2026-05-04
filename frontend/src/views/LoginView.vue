@@ -1,5 +1,5 @@
 <template>
-  <section class="mx-auto max-w-xl rounded-[2rem] border border-slate-200 bg-white/90 p-8 shadow-[0_20px_60px_-40px_rgba(15,23,42,0.28)]">
+  <section class="mx-auto max-w-xl rounded-[2rem] border border-white/80 bg-white/90 p-6 shadow-[0_24px_70px_-42px_rgba(15,23,42,0.36)] backdrop-blur sm:p-8">
     <PageHeader
       :label="$t('login.label')"
       :title="$t('login.title')"
@@ -10,7 +10,7 @@
     <FeedbackBanner class="mt-4" :message="errorMessage" tone="error" />
 
     <form class="mt-8 space-y-4" @submit.prevent="submitLogin">
-      <TextInput v-model="form.email" :label="$t('login.emailLabel')" type="email" required />
+      <TextInput v-model="form.username" :label="$t('login.usernameLabel')" required />
       <TextInput
         v-model="form.password"
         :label="$t('login.passwordLabel')"
@@ -23,9 +23,9 @@
       </Button>
     </form>
 
-    <p class="mt-6 text-sm text-slate-600">
+    <p class="mt-6 text-sm leading-6 text-slate-600">
       {{ $t('login.registerPrompt') }}
-      <RouterLink class="font-semibold text-emerald-700 hover:text-emerald-600" to="/register">
+      <RouterLink class="font-semibold text-emerald-700 outline-none transition hover:text-emerald-600 focus-visible:rounded-md focus-visible:ring-4 focus-visible:ring-emerald-100" to="/register">
         {{ $t('login.registerLink') }}
       </RouterLink>
     </p>
@@ -43,7 +43,7 @@ import FeedbackBanner from '../components/ui/FeedbackBanner.vue'
 import { useAuth } from '../composables/useAuth'
 
 const form = reactive({
-  email: '',
+  username: '',
   password: '',
 })
 
@@ -59,7 +59,7 @@ const infoMessage = ref('')
 watch(
   () => route.query,
   (query) => {
-    form.email = typeof query.email === 'string' ? query.email : form.email
+    form.username = typeof query.username === 'string' ? query.username : form.username
     infoMessage.value = query.registered === '1' ? t('login.registrationSuccess') : ''
   },
   { immediate: true },
@@ -80,7 +80,7 @@ const submitLogin = async () => {
 
   try {
     await auth.login({
-      email: form.email,
+      username: form.username,
       password: form.password,
     })
     await router.push(resolveRedirectTarget())
