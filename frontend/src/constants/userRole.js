@@ -1,4 +1,4 @@
 export const USER_ROLE = Object.freeze({
-  CUSTOMER: 'CUSTOMER',
-  EMPLOYEE: 'EMPLOYEE',
+  USER: 'USER',
+  ADMIN: 'ADMIN',
 })
